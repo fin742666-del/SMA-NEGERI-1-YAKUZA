@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fasilitas | SMA Sakura</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Nunito:wght@400;600&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4e73df;
+      --accent: #f6c324;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: #f9fbfd;
+    }
+
+    .navbar-brand {
+      font-family: 'Poppins', sans-serif;
+      font-weight: 700;
+      color: var(--primary) !important;
+    }
+
+    .facility-card {
+      text-align: center;
+      padding: 2rem;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+    }
+
+    footer {
+      background: var(--primary);
+      color: white;
+      padding: 2rem 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">SMA Sakura</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="guru.html">Guru</a></li>
+          <li class="nav-item"><a class="nav-link" href="siswa.html">Siswa</a></li>
+          <li class="nav-item"><a class="nav-link active" href="fasilitas.html">Fasilitas</a></li>
+          <li class="nav-item"><a class="nav-link" href="prestasi.html">Prestasi</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container py-5">
+    <h2 class="text-center fw-bold text-primary mb-5">Fasilitas Sekolah</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="facility-card">
+          <img src="A.jpg" class="rounded mb-3" width="100" alt="Perpustakaan">
+          <h5>Perpustakaan Digital</h5>
+          <p>Akses buku & jurnal online 24/7</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card">
+          <img src="A.jpg" class="rounded mb-3" width="100" alt="Laboratorium">
+          <h5>Laboratorium IPA</h5>
+          <p>Lengkap dengan peralatan modern</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="facility-card">
+          <img src="A.jpg" class="rounded mb-3" width="100" alt="Lapangan Olahraga">
+          <h5>Lapangan Serbaguna</h5>
+          <p>Untuk olahraga & upacara</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="mt-5">
+    <div class="container text-center">
+      <p class="mb-0">&copy; 2025 SMA Negeri 1 Sakura. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
